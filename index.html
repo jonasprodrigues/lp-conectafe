@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ConectaFé</title>
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-[#07182A] flex flex-col min-h-screen">
+
+  <!-- Cabeçalho -->
+    <header class="bg-[#2E4155] flex justify-between items-center px-6 py-3">
+    <div class="flex items-center">
+        <img src="assets/logo.png" alt="Logo" class="h-20">
+        <span class="text-white font-bold text-xl ml-3">ConectaFé</span>
+    </div>
+
+      <div class="flex items-center">
+        <span class="text-xl md:text-2xl font-semibold text-white">Conectando os fiéis com a paróquia</span>
+    </div>
+
+    <!-- Menu desktop -->
+    <div class="hidden md:flex items-center space-x-3">
+        <button class="text-white hover:underline">Início</button>
+        <button class="text-white hover:underline">Sobre</button>
+        <button onclick="window.open('/#/login', '_blank')" class="bg-white text-blue-800 px-4 py-2 rounded hover:bg-gray-200 transition">
+        Entrar
+        </button>
+    </div>
+
+    <!-- Botão hamburger mobile -->
+    <div class="md:hidden">
+        <button id="btn-menu" class="text-white text-2xl">&#9776;</button>
+    </div>
+    </header>
+
+    <!-- Menu mobile -->
+    <div id="menu-mobile" class="hidden bg-[#0D1B2A] flex flex-col items-center space-y-2 py-3">
+    <button class="text-white hover:underline">Início</button>
+    <button class="text-white hover:underline">Sobre</button>
+    <button onclick="window.open('/#/login', '_blank')" class="bg-white text-blue-800 px-4 py-2 rounded hover:bg-gray-200 transition">
+        Entrar
+    </button>
+    </div>
+
+<!-- Área principal com vídeo e imagem sobreposta -->
+<main class="relative overflow-hidden h-[600px] md:h-[600px] lg:h-[700px] xl:h-[700px]">
+
+  <!-- Vídeo de fundo -->
+  <video autoplay muted loop class="absolute top-0 left-[25%] md:right-0 w-[100%] md:w-[90%] h-full object-cover z-0">
+    <source src="assets/video.mp4" type="video/mp4">
+    Seu navegador não suporta o vídeo.
+  </video>
+
+  <!-- Imagem sobreposta de fundo -->
+  <img src="assets/sobreposicao.png" alt="Sobreposição" 
+       class="absolute top-0 left-0 w-[90%] md:w-[65%] h-full object-cover mx-auto md:mx-0 z-0">
+
+  <!-- Conteúdo: títulos e imagens -->
+  <section class="relative z-10 flex flex-col md:flex-row justify-between px-6 py-12 gap-8">
+
+
+    <!-- Div esquerda: títulos + 2 imagens -->
+    <div class="md:w-1/2 ml-[4%] mt-[10%] flex flex-col gap-40">
+      <!-- Títulos -->
+      <div class="space-y-4">
+        <h1 class="text-2xl md:text-4xl font-bold text-white">Bem-vindo ao ConectaFé</h1>
+        <h2 class="text-xl md:text-2xl font-semibold text-white">Sua plataforma de conexão e fé</h2>
+      </div>
+
+      <!-- Imagens lado a lado -->
+      <div class="flex flex-wrap gap-4">
+        <img src="assets/google-play.png" alt="Google Play" class="w-1/2 md:w-48 h-auto object-contain rounded-lg">
+        <img src="assets/apple-store.png" alt="App Store" class="w-1/2 md:w-48 h-auto object-contain rounded-lg">
+      </div>
+    </div>
+
+<!-- Div direita: imagem sobreposta (celular) --> 
+    <div 
+      class="absolute 
+      top-[65%] 
+      left-[60%]      /* mobile */
+         sm:left-[60%]   /* small screens */
+         md:left-[50%]   /* medium screens */
+         lg:left-[40%]   /* large screens */
+         xl:left-[35%]   /* extra large screens */
+      transform 
+      -translate-y-1/2 
+      z-50 
+      w-1/2 
+      md:w-auto"
+      > 
+      <img 
+        src="assets/celular.png" 
+        alt="Celular" 
+        class="w-full 
+        max-h-[30rem] 
+        object-contain"> 
+    </div>
+
+  </section>
+
+</main>
+
+
+
+
+
+
+
+
+<section class="relative w-full min-h-screen flex flex-col md:flex-row items-center">
+
+ <!-- Imagem à esquerda -->
+<div class="w-[600px] md:w-2/3 h-[600px] md:h-[450px]">
+  <img src="assets/palmaDaMao.jpg" alt="Palma da mão"
+       class="w-full h-full object-cover object-left rounded-br-3xl md:rounded-br-[80px]">
+</div>
+
+
+  <!-- Texto à direita -->
+  <div class="w-full md:w-1/2 flex items-center justify-center p-6 md:p-12">
+    <div class="bg-white/80 backdrop-blur-sm p-6 md:p-12 rounded-2xl shadow-xl max-w-lg text-center md:text-left">
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-bold text-gray-900 mb-4">
+        A PARÓQUIA E O FIEL <br> AINDA MAIS CONECTADOS
+      </h1>
+      <p class="text-gray-700 mb-6 text-lg">
+        Conectamos a comunidade e a paróquia de maneira simples e moderna. 
+        Informação, eventos e serviços ao alcance de todos.
+      </p>
+      <a href="https://api.whatsapp.com/send?phone=5511941941969&text=Ol%C3%A1,%20vim%20pelo%20site" 
+         class="inline-flex items-center gap-2 px-6 py-3 bg-yellow-700 hover:bg-yellow-800 text-white font-semibold rounded-lg transition-all">
+        <i class="bi bi-whatsapp text-xl"></i>
+        Fale com um especialista
+      </a>
+    </div>
+  </div>
+
+</section>
+
+
+
+
+<section id="funcionalidades" class="py-16 bg-white">
+  <div class="max-w-7xl mx-auto px-6">
+
+    <!-- GRID DE CARDS -->
+    <div class="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-8 gap-6 mb-12">
+      <!-- Card -->
+      <img src="assets/funcionalidades/1.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/2.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/3.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/4.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/5.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/6.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/7.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+      <img src="assets/funcionalidades/8.png" alt="Funcionalidades"
+           class="bg-gray-100 p-0 rounded-lg shadow">
+    </div>
+
+    <!-- DIV DE BAIXO -->
+    <div class="bg-[#adc1da] rounded-2xl overflow-hidden">
+      <!-- Imagem desktop -->
+      <img src="assets/funcionalidades/comunica1.png" alt="Funcionalidades"
+           class="hidden md:block w-full h-auto object-cover">
+      <!-- Imagem mobile -->
+      <img src="assets/funcionalidades/comunica2.png" alt="Funcionalidades Mobile"
+           class="block md:hidden w-full h-auto object-cover">
+
+      <!-- Texto -->
+      <div class="p-8 text-center block md:hidden">
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">IGREJA NA PALMA DA MÃO</h2>
+        <p class="text-lg text-gray-700 max-w-2xl mx-auto">
+           Com o Sistema Eclesial, os fiéis recebem em tempo real as informações da paróquia, vivendo uma experiência de fé mais próxima e participativa.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Rodapé -->
+  <footer class="bg-[#0D1B2A] px-6 py-3 text-center text-white text-sm">
+    <hr class="border-white/25 mb-2">
+    <p class="text-white/60">Fale conosco  |  Termos de uso  |  Segurança e privacidade</p>
+    <p class="text-white/60">appconectafe.com.br — 2025 – © Todos os direitos reservados</p>
+  </footer>
+
+  <script>
+    window.addEventListener('DOMContentLoaded', () => {
+        const btnMenu = document.getElementById('btn-menu');
+        const menuMobile = document.getElementById('menu-mobile');
+
+        btnMenu.addEventListener('click', () => {
+        menuMobile.classList.toggle('hidden');
+        });
+    });
+    </script>
+
+
+</body>
+</html>
